@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Asistencia QR</string>
+    <string name="login_titulo">Control de Asistencia</string>
+    <string name="login_subtitulo">Registra tu entrada y salida con un código QR</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- El tema visual real está en Compose (ui/theme/Theme.kt).
+         Este tema base solo evita la barra de acción del sistema. -->
+    <style name="Theme.AsistenciaQR" parent="android:Theme.Material.NoActionBar" />
+</resources>
